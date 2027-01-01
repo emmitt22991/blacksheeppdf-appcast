@@ -6,6 +6,12 @@
     <description>Auto-update feed for Black Sheep PDF</description>
     <language>en</language>
     <item>
+      <title>Version 1.5.9</title>
+      <pubDate>Fri, 01 Jan 2027 17:29:54 +0000</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/emmitt22991/blacksheeppdf-appcast/releases/download/v1.5.9/BlackSheepPDF-1.5.9.dmg" length="5294368" type="application/octet-stream" sparkle:version="27" sparkle:shortVersionString="1.5.9" sparkle:edSignature="43FbBx5mDAVH8EQy8JYmwjQG1PJlVP01/T/hrqnyheGNXB1S9FPnO+5GEBVdFzDXMD82do3OmsGsyhCA0LcxCA==" />
+    </item>
+    <item>
       <title>Version 1.5.7</title>
       <pubDate>Thu, 24 Sep 2026 13:30:11 +0000</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
