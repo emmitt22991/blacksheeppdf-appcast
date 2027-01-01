@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Black Sheep PDF for Windows</title>
+    <item>
+      <title>1.0.1</title>
+      <pubDate>Fri, 01 Jan 2027 16:22:11 GMT</pubDate>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <description>First release of Black Sheep PDF for Windows. It does everything the Mac app does: read, search, organize, merge, split, black out, fill and build forms, and lay every open PDF out on one board.</description>
+      <enclosure url="https://github.com/emmitt22991/blacksheeppdf-appcast/releases/download/win-v1.0.1/BlackSheepPDF.exe" length="68861305" type="application/octet-stream" sparkle:edSignature="AZknIGfqdJelGG4Mzj25fJeiCE+6RXD6LYPrXx/1kWvAjr0Vwiazt8Bx8naCwEkMFb1q6r74GONZ9rFoBzlvBA==" />
+    </item>
+  </channel>
+</rss>
