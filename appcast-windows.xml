@@ -3,6 +3,13 @@
   <channel>
     <title>Black Sheep PDF for Windows</title>
     <item>
+      <title>1.0.3</title>
+      <pubDate>Fri, 01 Jan 2027 17:42:21 GMT</pubDate>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <description>After an update, the old copy of the app is now always removed right away.</description>
+      <enclosure url="https://github.com/emmitt22991/blacksheeppdf-appcast/releases/download/win-v1.0.3/BlackSheepPDF.exe" length="68865921" type="application/octet-stream" sparkle:edSignature="eDl5etgcbqkPbRka/4Y5Kwl7nd6jT+yXd8I1UuyvHrbBrS73/MvgUcypCpLZR7020kiIms7ag14QoH6ZN54XCA==" />
+    </item>
+    <item>
       <title>1.0.2</title>
       <pubDate>Fri, 01 Jan 2027 17:25:08 GMT</pubDate>
       <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
